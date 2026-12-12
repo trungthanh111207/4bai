@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: python-datalab-25ckdl
+    runtime: static
+    buildCommand: echo ready
+    staticPublishPath: ./public
